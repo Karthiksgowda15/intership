@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Console Calculator</title>
+</head>
+
+<body>
+
+<h2>JavaScript Calculator - Check Console</h2>
+<p>Open Developer Tools (F12) → Go to Console</p>
+
+<script>
+
+function calculator(num1, num2, operator) {
+    if(operator === "+") return num1 + num2;
+    if(operator === "-") return num1 - num2;
+    if(operator === "*") return num1 * num2;
+    if(operator === "/") {
+        if(num2 === 0) return "Cannot divide by zero";
+        return num1 / num2;
+    }
+    return "Invalid operator";
+}
+
+let a = parseFloat(prompt("Enter first number:"));
+let b = parseFloat(prompt("Enter second number:"));
+let op = prompt("Enter operator (+, -, *, /):");
+
+console.log("Result:", calculator(a, b, op));
+
+</script>
+
+</body>
+</html>
